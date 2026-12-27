@@ -4,7 +4,7 @@ export const pricingContent = {
     title: 'Clear starting points for your',
     titleAccent: 'wedding morning.',
     description:
-      'Wedding packages start at $700 on weekends and $350 on weekdays. Share your date, party size, and location — we will send a custom quote that fits.',
+      'Wedding packages start at $700 on weekends and $350 on weekdays. Share your date, party size, and location - we will send a custom quote that fits.',
     primaryCta: { label: 'Request a quote', href: '/check-your-date' },
     secondaryCta: { label: 'Read FAQs', href: '/faqs' },
   },
@@ -60,7 +60,7 @@ export const pricingContent = {
       },
       {
         title: 'Hair extensions',
-        description: 'Installation of client-provided hair extensions is $30.',
+        description: 'We install client-provided hair extensions.',
       },
       {
         title: 'False eyelashes',
@@ -87,13 +87,6 @@ export const pricingContent = {
         description:
           'Includes hair and makeup application with false eyelashes.',
       },
-    ],
-  },
-  hair: {
-    title: 'Hair styling',
-    items: [
-      { title: 'Bridal hair styling', description: '$140' },
-      { title: 'Standard hair styling', description: '$100' },
     ],
   },
   note: {

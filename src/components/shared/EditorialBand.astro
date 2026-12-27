@@ -15,7 +15,7 @@ interface Props {
 const { image, caption, class: className = '' } = Astro.props;
 ---
 
-<section class:list={['py-3 sm:py-4', className]}>
+<section class:list={['py-8 sm:py-10 lg:py-12', className]}>
   <div class="frame-bleed">
     <figure class="frame-media mx-auto w-fit max-w-full">
       <SiteImage src={image.src} alt={image.alt} class="frame-photo" />
